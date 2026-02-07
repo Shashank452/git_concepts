@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Git Consepts</title>
 </head>
+
 <body>
     <h1>Git</h1>
-    <p>Git is a version controle system that works on distributed system.</p> 
-    <h2>Workflow/Steps to use the Git</h2><hr>
+    <p>Git is a version controle system that works on distributed system.</p>
+    <h2>Workflow/Steps to use the Git</h2>
+    <hr>
     <ol>
         <li>
             <h3>Initialize the Git</h3>
@@ -32,15 +35,85 @@
         <li>
             <h3>Add the files to staging/track</h3>
             <p>Use: git add file_name</p>
+            <ul>
+                <li>
+                    <h4>Check the status of files</h4>
+                    <p>Shows modified, staged, and untracked files.</p>
+                    <p>Use: git status</p>
+                </li>
+            </ul>
         </li>
+
         <li>
             <h3>To commit the files to local repo</h3>
             <p>Use: git commit file_name(optional) -m "message"</p>
+            <ul>
+                <li>
+                    <h4>View commit history</h4>
+                    <p>Displays the list of commits made in the repository.</p>
+                    <p>Use: git log</p>
+                </li>
+            </ul>
         </li>
         <li>
             <h3>To copy the changes in the remote repo</h3>
             <p>Use: git pull origin branch_name</p>
         </li>
+        <li>
+            <h3>Create a new branch</h3>
+            <p>Creates a new branch from the current branch.</p>
+            <p>Use: git branch branch_name</p>
+        </li>
+
+        <li>
+            <h3>Switch to another branch</h3>
+            <p>Moves from one branch to another.</p>
+            <p>Use: git checkout branch_name</p>
+        </li>
+
+        <li>
+            <h3>Create and switch branch at the same time</h3>
+            <p>Creates a new branch and switches to it.</p>
+            <p>Use: git checkout -b branch_name</p>
+        </li>
+
+        <li>
+            <h3>Merge branches</h3>
+            <p>Merges the specified branch into the current branch.</p>
+            <p>Use: git merge branch_name</p>
+        </li>
+
+        <li>
+            <h3>Connect local repo to remote repo</h3>
+            <p>Adds a remote repository URL.</p>
+            <p>Use: git remote add origin repository_url</p>
+        </li>
+
+        <li>
+            <h3>Push changes to remote repository</h3>
+            <p>Uploads local commits to the remote repository.</p>
+            <p>Use: git push origin branch_name</p>
+        </li>
+
+        <li>
+            <h3>Clone a repository</h3>
+            <p>Creates a copy of an existing remote repository.</p>
+            <p>Use: git clone repository_url</p>
+        </li>
+
+        <li>
+            <h3>Remove a file from staging</h3>
+            <p>Unstages a file without deleting it.</p>
+            <p>Use: git restore --staged file_name</p>
+        </li>
+
+        <li>
+            <h3>Discard local changes</h3>
+            <p>Reverts file changes to the last committed version.</p>
+            <p>Use: git restore file_name</p>
+        </li>
+
     </ol>
 </body>
+
 </html>
